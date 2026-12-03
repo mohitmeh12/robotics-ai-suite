@@ -17,7 +17,7 @@ There is a seperate GMSL AIC **SOM-CM10** This guide will also cover how to powe
 
 - A monitor with an **HDMI** port
 - **USB Keybaord and mouse**
-- **ATX Power supply** (90 watts) is what I recommend. This must ahve CPU connector that splits to 2x2.
+- **ATX Power supply** (90 watts) is what I recommend. This must have a CPU connector that splits to 2x2.
 - **Jumper Cables** for ATX Power supply
 
 ## Overall Flow
